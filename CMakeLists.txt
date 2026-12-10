@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(SakuraGT LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 6.11 REQUIRED COMPONENTS Quick Qml)
+add_executable(SakuraGT runtime/LayeredAirflowMain.cpp runtime/LayeredAirflowView.hpp runtime/FourFluid.hpp runtime/MomoVoice.hpp)
+target_link_libraries(SakuraGT PRIVATE Qt6::Quick Qt6::Qml)

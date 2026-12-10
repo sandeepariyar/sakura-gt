@@ -1,0 +1,2 @@
+VARYING vec2 washUv;
+void MAIN() { POSITION = MODELVIEWPROJECTION_MATRIX * vec4(VERTEX, 1.0);  washUv = UV0; }

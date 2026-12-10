@@ -1,0 +1,8 @@
+build*/
+out/
+/app/assets/demo.wav
+/runtime/MomoSpeech.exe
+/runtime/*.txt
+/runtime/*.wav
+/runtime/*.png
+*.user

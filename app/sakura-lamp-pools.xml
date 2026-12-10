@@ -1,0 +1,18 @@
+<InstanceTable>
+<Instance position="-3.6 .04 -10" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 -10" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 -7" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 -7" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 -4" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 -4" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 -1" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 -1" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 2" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 2" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 5" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 5" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 8" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 8" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="-3.6 .04 11" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+<Instance position="3.6 .04 11" scale=".018 .018 1" eulerRotation="-90 0 0" color="#ffffff"/>
+</InstanceTable>
