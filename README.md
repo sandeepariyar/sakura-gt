@@ -11,7 +11,20 @@ An independent automotive HMI prototype by **Sandeep Pariyar**.
 
 ![Sakura Sanctuary in the original Qt build](docs/Sakura%20GT%20-%20Reflection%20Angle.png)
 
-## What is what
+## Two places, one cockpit
+
+| Neon City | Cabin airflow |
+| :--- | :--- |
+| ![Neon City and the blended route map](docs/Sakura%20GT%20-%20Blended%20Street%20Map.png) | ![Air flowing from the dashboard vents](docs/Sakura%20GT%20-%20Clean%20Airflow.png) |
+| The map fades into the live street, while the driver readout stays put. | Aim the air and watch it spread through the cabin. |
+
+
+| Music | Momo |
+| :--- | :--- |
+| ![Music cover rail and player](website/captures/music.png) | ![Momo voxel voice companion](website/captures/momo.png) |
+| A sideways cover rail and Now Playing on the dock. | A voice companion that leaves the driver readout clear. |
+
+## Under the surface
 
 | Part | How it works |
 | --- | --- |
@@ -22,9 +35,8 @@ An independent automotive HMI prototype by **Sandeep Pariyar**.
 | Lighting | Qt Quick 3D lights shape the car. Emissive lamps, camera-facing halos, and shader-driven ground pools make headlights and lanterns read without a full-screen bloom pass. |
 | Shadows | The under-car shadow is a soft, precomputed alpha mask on a ground quad. It travels with the car, with no live shadow map for that contact effect. |
 | Rain | Instanced streaks end at fixed paver points and trigger splash rings at those same locations. A wet surface shader makes nearby pools of light more visible. |
+| Music | The QML cover rail and mini-player share one Qt Multimedia playback state. Original audio and artwork are not bundled. |
 | Momo companion | An optional Windows speech helper recognizes a small command grammar and speaks a response. It is not a cloud assistant. |
-
-[Airflow in the original build](docs/Sakura%20GT%20-%20Clean%20Airflow.png) · [Drive and navigation](docs/Sakura%20GT%20-%20Blended%20Street%20Map.png)
 
 ## Code map
 
