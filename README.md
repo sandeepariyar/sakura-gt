@@ -60,5 +60,6 @@ Open **Airflow** from Home or **Street demo** for a simulated intersection. Pass
 The screenshots are from the original Windows build. The public source build uses a procedural sedan built from Qt primitives, and does not distribute the licensed Lucid mesh or its textures, the original playlist or cover art, or the custom speed font.
 
 - Original vehicle shown in captures: [Lucid Air Sapphire 2024 by geyges](https://sketchfab.com/3d-models/lucid-air-sapphire-2024-06159f1e901840e4ac938536fcd742e0), under the [Sketchfab Standard license](https://sketchfab.com/licenses). No affiliation with Lucid Motors is implied.
+- Music and release covers shown in the desktop capture: [Nihilore](https://www.nihilore.com/). No audio files or standalone cover images are included in this repository.
 - [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) are credited for the offline Barcelona atlas. See [atlas attribution](app/assets/Barcelona_OSM_Attribution.md).
 - This is a prototype, not a production or automotive safety implementation.
